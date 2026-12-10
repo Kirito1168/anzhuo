@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <Switch
+                    android:id="@+id/sw_remind"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:checked="true"
+                    android:text="@string/setting_remind"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="@dimen/font_body_large" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/divider_1"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:layout_marginBottom="@dimen/space_16"
+                    android:background="@color/divider" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setting_threshold"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="@dimen/font_body_large"
+                    android:textStyle="bold" />
+
+                <TextView
+                    style="@style/Text.VQ.Hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:text="@string/setting_threshold_tip" />
+
+                <RadioGroup
+                    android:id="@+id/rg_threshold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_6"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="6 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_9"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="9 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_11"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="11 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <!-- 违章预警订阅 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/page_padding"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <Switch
+                    android:id="@+id/sw_alert"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:checked="true"
+                    android:text="@string/alert_subscribe"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="@dimen/font_body_large" />
+
+                <TextView
+                    style="@style/Text.VQ.Hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:text="@string/alert_subscribe_tip" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/alert_points_title"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="@dimen/font_body_large"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/rg_alert_points"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_alert_6"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="6 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_alert_9"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:checked="true"
+                        android:text="9 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_alert_11"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="11 分"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:text="@string/alert_fine_title"
+                    android:textColor="@color/textPrimary"
+                    android:textSize="@dimen/font_body_large"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/rg_alert_fine"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_fine_300"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="300 元"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_fine_500"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:checked="true"
+                        android:text="500 元"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+
+                    <RadioButton
+                        android:id="@+id/rb_fine_1000"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="1000 元"
+                        android:textColor="@color/textPrimary"
+                        android:textSize="@dimen/font_body_medium" />
+                </RadioGroup>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

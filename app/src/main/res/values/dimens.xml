@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TDesign 尺寸 Token 层：间距 2/4/6/8/12/16/20/24/28/32，圆角与控件高度统一 -->
+<resources>
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_28">28dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+
+    <dimen name="radius_small">4dp</dimen>
+    <dimen name="radius_default">6dp</dimen>
+    <dimen name="radius_large">9dp</dimen>
+    <dimen name="radius_extra">12dp</dimen>
+
+    <!-- 分割线 / 发丝线厚度 -->
+    <dimen name="divider_1">1dp</dimen>
+    <!-- 列表项行距（Typography 行内距，非布局间距） -->
+    <dimen name="line_spacing">3dp</dimen>
+    <!-- 查询结果列表固定高度 -->
+    <dimen name="list_height_fixed">240dp</dimen>
+
+    <dimen name="control_height">48dp</dimen>
+    <dimen name="control_height_medium">40dp</dimen>
+    <dimen name="control_height_small">32dp</dimen>
+    <dimen name="header_height">56dp</dimen>
+
+    <dimen name="page_padding">12dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+
+    <dimen name="font_title_large">18sp</dimen>
+    <dimen name="font_title_medium">16sp</dimen>
+    <dimen name="font_body_large">15sp</dimen>
+    <dimen name="font_body_medium">14sp</dimen>
+    <dimen name="font_body_small">12sp</dimen>
+    <dimen name="font_mark">22sp</dimen>
+    <!-- TDesign headline / display 级字号 -->
+    <dimen name="font_headline_small">24sp</dimen>
+    <dimen name="font_headline_medium">28sp</dimen>
+    <dimen name="font_display_medium">48sp</dimen>
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_8"
+    android:background="@drawable/bg_card"
+    android:descendantFocusability="blocksDescendants"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_plate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/textPrimary"
+            android:textSize="@dimen/font_title_large"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_default"
+            style="@style/Widget.VQ.Tag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/default_car"
+            android:textColor="@color/brandColor"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_info"
+        style="@style/Text.VQ.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_6" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/divider_1"
+        android:layout_marginTop="@dimen/space_12"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_set_default"
+            style="@style/Widget.VQ.Button.Text"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_medium"
+            android:layout_weight="1"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:text="@string/set_default" />
+
+        <Button
+            android:id="@+id/btn_edit"
+            style="@style/Widget.VQ.Button.Text"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_medium"
+            android:layout_weight="1"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:text="@string/edit" />
+
+        <Button
+            android:id="@+id/btn_delete"
+            style="@style/Widget.VQ.Button.Danger"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_medium"
+            android:layout_weight="1"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:text="@string/delete" />
+    </LinearLayout>
+</LinearLayout>

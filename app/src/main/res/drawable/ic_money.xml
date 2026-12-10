@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TDesign Icons (tdesign-icons-svg 0.4.8) - money -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21 11.0033H20.8243L19.0007 5.66992L3.35369 11.0033L3 10.9999M2.5 11.0043H2.99942L14.1465 2.09998L16.9636 6.04956"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.5 16C14.5 17.3807 13.3807 18.5 12 18.5C10.6193 18.5 9.5 17.3807 9.5 16C9.5 14.6193 10.6193 13.5 12 13.5C13.3807 13.5 14.5 14.6193 14.5 16Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.5002 11V21H2.5002L2.5002 11L21.5002 11Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2.5 11L4.5 11C4.5 12.1046 3.60457 13 2.5 13L2.5 11Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.5005 11H19.5C19.5 12.1048 20.3956 13.0005 21.5005 13.0005V11Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2.5 21H4.50195C4.50195 19.8944 3.60565 18.998 2.5 18.998L2.5 21Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.5 21H19.5C19.5 19.8954 20.3954 19 21.5 19V21Z"
+        android:strokeColor="@color/iconPathBase"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+</vector>

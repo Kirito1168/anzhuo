@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <TextView
+                android:id="@+id/tv_plate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_brand_soft"
+                android:gravity="center"
+                android:padding="@dimen/space_24"
+                android:textColor="@color/brandColor"
+                android:textSize="@dimen/font_headline_small"
+                android:textStyle="bold" />
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:padding="@dimen/space_8"
+                android:stretchColumns="1">
+
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_vin" />
+                    <TextView android:id="@+id/tv_vin" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_engine" />
+                    <TextView android:id="@+id/tv_engine" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_brand" />
+                    <TextView android:id="@+id/tv_brand" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_color" />
+                    <TextView android:id="@+id/tv_color" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_owner" />
+                    <TextView android:id="@+id/tv_owner" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+                <TableRow>
+                    <TextView style="@style/Text.VQ.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" android:text="@string/label_note" />
+                    <TextView android:id="@+id/tv_note" style="@style/Text.VQ.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="@dimen/space_8" />
+                </TableRow>
+            </TableLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding"
+                android:weightSum="3">
+
+                <TextView
+                    android:id="@+id/tv_count"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/brandColor"
+                    android:textSize="@dimen/font_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_points"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/errorColor"
+                    android:textSize="@dimen/font_title_medium"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_fine"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/errorColor"
+                    android:textSize="@dimen/font_title_medium"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- 年检 / 保险到期 -->
+            <LinearLayout
+                style="@style/Widget.VQ.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/page_padding"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Text.VQ.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/due_title" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Text.VQ.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/due_inspection" />
+
+                        <TextView
+                            android:id="@+id/tv_due_inspection"
+                            style="@style/Text.VQ.Value"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_4" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Text.VQ.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/due_insurance" />
+
+                        <TextView
+                            android:id="@+id/tv_due_insurance"
+                            style="@style/Text.VQ.Value"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_4" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_edit_dates"
+                        style="@style/Widget.VQ.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1"
+                        android:text="@string/due_edit" />
+
+                    <Button
+                        android:id="@+id/btn_upkeep"
+                        style="@style/Widget.VQ.Button.Light"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/control_height_medium"
+                        android:layout_weight="1"
+                        android:text="@string/mine_upkeep" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_violations"
+                style="@style/Widget.VQ.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginTop="@dimen/space_16"
+                android:text="@string/view_violation" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

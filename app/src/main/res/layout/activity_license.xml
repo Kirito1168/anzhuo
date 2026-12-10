@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <!-- 记分卡 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_hero_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_20">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/license_card_title"
+                    android:textColor="@color/textAntiSecondary"
+                    android:textSize="@dimen/font_body_medium" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_used_points"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/textAnti"
+                        android:textSize="@dimen/font_display_medium"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_8"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_total_points"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/textAntiSecondary"
+                            android:textSize="@dimen/font_body_medium" />
+
+                        <TextView
+                            android:id="@+id/tv_remain_points"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:textColor="@color/textAntiSecondary"
+                            android:textSize="@dimen/font_body_small" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_used_label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:text="@string/license_used"
+                        android:textColor="@color/textAntiSecondary"
+                        android:textSize="@dimen/font_body_small" />
+                </LinearLayout>
+
+                <ProgressBar
+                    android:id="@+id/pb_points"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_8"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:max="100"
+                    android:progressDrawable="@drawable/bg_progress_points" />
+            </LinearLayout>
+
+            <!-- 详情卡 -->
+            <LinearLayout
+                style="@style/Widget.VQ.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/page_padding"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.VQ.Section"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/license_info" />
+
+                    <TextView
+                        android:id="@+id/tv_level"
+                        style="@style/Widget.VQ.Tag"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/brandColor" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16" />
+
+                <TextView
+                    android:id="@+id/tv_license_no"
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8" />
+
+                <TextView
+                    android:id="@+id/tv_cycle"
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8" />
+
+                <TextView
+                    android:id="@+id/tv_countdown"
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:textColor="@color/warningColor" />
+
+                <TextView
+                    android:id="@+id/tv_issue"
+                    style="@style/Text.VQ.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_reset_cycle"
+                style="@style/Widget.VQ.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginTop="@dimen/page_padding"
+                android:text="@string/license_reset" />
+
+            <TextView
+                style="@style/Text.VQ.Hint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:gravity="center"
+                android:text="@string/license_tip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

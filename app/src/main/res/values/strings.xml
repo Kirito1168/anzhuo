@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">违章查询</string>
+    <string name="app_name_en">VIOLATION QUERY</string>
+    <string name="app_slogan">懂你的车，更懂你的每一段路</string>
+    <string name="app_version">v1.0</string>
+
+    <!-- 启动页 -->
+    <string name="splash_loading">正在唤醒引擎…</string>
+    <string name="splash_ready">座驾已就位</string>
+
+    <!-- 登录注册 -->
+    <string name="login_title">欢迎回来</string>
+    <string name="login_subtitle">登录后可同步你的车辆与违章数据</string>
+    <string name="login_username">账号</string>
+    <string name="login_password">密码</string>
+    <string name="login_hint_username">请输入账号</string>
+    <string name="login_hint_password">请输入密码</string>
+    <string name="login_action">登 录</string>
+    <string name="login_to_register">还没有账号？立即注册</string>
+    <string name="register_title">创建账号</string>
+    <string name="register_subtitle">注册后即可绑定车辆、查询违章</string>
+    <string name="register_nickname">昵称</string>
+    <string name="register_confirm">确认密码</string>
+    <string name="register_hint_nickname">请输入昵称</string>
+    <string name="register_hint_confirm">请再次输入密码</string>
+    <string name="register_action">注 册</string>
+    <string name="register_to_login">已有账号？返回登录</string>
+    <string name="login_err_empty">账号和密码不能为空</string>
+    <string name="login_err_wrong">账号或密码不正确</string>
+    <string name="login_err_short_pwd">密码至少 6 位</string>
+    <string name="login_err_pwd_diff">两次输入的密码不一致</string>
+    <string name="login_err_exists">该账号已被注册</string>
+    <string name="login_err_user_len">账号需为 4~16 位字母或数字</string>
+    <string name="login_success">登录成功</string>
+    <string name="register_success">注册成功，已自动登录</string>
+    <string name="logout">退出登录</string>
+    <string name="logout_confirm">确定要退出当前账号吗？</string>
+    <string name="logout_success">已退出登录</string>
+    <string name="not_login">点击登录</string>
+    <string name="not_login_tip">登录后享受更完整的车辆服务</string>
+    <string name="login_remember">记住登录状态</string>
+
+    <!-- 导航 -->
+    <string name="tab_home">首页</string>
+    <string name="tab_violation">违章</string>
+    <string name="tab_vehicle">车辆</string>
+    <string name="tab_remind">提醒</string>
+    <string name="tab_mine">我的</string>
+
+    <!-- 我的 -->
+    <string name="mine_service">我的服务</string>
+    <string name="mine_other">其他</string>
+    <string name="mine_license">驾驶证记分</string>
+    <string name="mine_message">消息中心</string>
+    <string name="mine_upkeep">加油保养</string>
+    <string name="mine_statistics">违章统计</string>
+    <string name="mine_history">查询历史</string>
+    <string name="mine_payment">缴费记录</string>
+    <string name="mine_settings">系统设置</string>
+    <string name="mine_about">关于软件</string>
+
+    <!-- 驾驶证记分 -->
+    <string name="license_card_title">本记分周期已用分</string>
+    <string name="license_used">已用分</string>
+    <string name="license_info">驾驶证信息</string>
+    <string name="license_cycle">记分周期：%1$s 至 %2$s</string>
+    <string name="license_countdown">距离清分还有 %1$d 天（%2$s）</string>
+    <string name="license_countdown_done">本周期已结束，可进行清分</string>
+    <string name="license_issue">初次领证：%1$s</string>
+    <string name="license_reset">本周期清分</string>
+    <string name="license_reset_tip">清分后本周期已用分归零，并从今天开始新的记分周期。演示环境可随时重置。</string>
+    <string name="license_reset_done">已清分，新的记分周期开始</string>
+    <string name="remain_points">剩余 %1$d 分</string>
+    <string name="license_tip">演示数据，实际以交管部门记录为准</string>
+
+    <!-- 加油保养 -->
+    <string name="upkeep_title">加油保养</string>
+    <string name="upkeep_total">累计花费</string>
+    <string name="upkeep_count">共 %1$d 条记录</string>
+    <string name="upkeep_add">记一笔</string>
+    <string name="upkeep_empty">暂无用车记录</string>
+    <string name="upkeep_type">类型</string>
+    <string name="upkeep_amount">金额（元）</string>
+    <string name="upkeep_mileage">当前里程（km）</string>
+    <string name="upkeep_date">日期</string>
+    <string name="upkeep_remark">备注</string>
+    <string name="upkeep_hint_amount">例如 380</string>
+    <string name="upkeep_hint_mileage">例如 15420</string>
+    <string name="upkeep_hint_remark">选填</string>
+    <string name="upkeep_save">保存</string>
+    <string name="upkeep_err_amount">请输入有效金额</string>
+    <string name="upkeep_err_mileage">请输入有效里程</string>
+    <string name="upkeep_saved">记录已保存</string>
+    <string name="upkeep_delete_confirm">确定删除这条记录吗？</string>
+    <string name="upkeep_all_vehicle">全部车辆</string>
+    <string name="upkeep_mileage_label">%1$d km</string>
+    <string name="type_fuel">加油</string>
+    <string name="type_maintain">保养</string>
+    <string name="type_repair">维修</string>
+
+    <!-- 首页 -->
+    <string name="home_greeting">您好</string>
+    <string name="home_greeting_user">您好，%1$s</string>
+    <string name="home_default_car">当前车辆</string>
+    <string name="home_no_vehicle">尚未绑定车辆</string>
+    <string name="home_stat_violation">违章总数</string>
+    <string name="home_stat_points">累计扣分</string>
+    <string name="home_stat_fine">待缴罚款</string>
+    <string name="home_quick_query">违章查询</string>
+    <string name="home_quick_vehicle">车辆管理</string>
+    <string name="home_quick_history">查询历史</string>
+    <string name="home_quick_remind">到期提醒</string>
+    <string name="home_quick_pay">在线缴费</string>
+    <string name="home_quick_stat">违章统计</string>
+    <string name="home_quick_settings">系统设置</string>
+    <string name="home_quick_about">关于软件</string>
+    <string name="home_quick_license">驾驶证记分</string>
+    <string name="home_quick_upkeep">加油保养</string>
+    <string name="home_recent">最近违章</string>
+    <string name="home_view_all">查看全部</string>
+
+    <!-- 车辆 -->
+    <string name="title_vehicle_list">我的车辆</string>
+    <string name="title_add_vehicle">绑定车辆</string>
+    <string name="title_edit_vehicle">编辑车辆</string>
+    <string name="title_vehicle_detail">车辆详情</string>
+    <string name="label_plate">车牌号</string>
+    <string name="label_vin">车架号</string>
+    <string name="label_engine">发动机号</string>
+    <string name="label_brand">品牌型号</string>
+    <string name="label_color">车身颜色</string>
+    <string name="label_owner">车主姓名</string>
+    <string name="label_note">备注</string>
+    <string name="hint_plate">例如：苏A12345</string>
+    <string name="hint_vin">17 位车架号</string>
+    <string name="hint_engine">例如：1234567</string>
+    <string name="hint_brand">例如：大众朗逸</string>
+    <string name="hint_color">例如：白色</string>
+    <string name="hint_owner">请输入车主姓名</string>
+    <string name="hint_note">选填</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="default_car">默认车辆</string>
+    <string name="set_default">设为默认</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="view_violation">查看违章</string>
+    <string name="due_title">年检与保险</string>
+    <string name="due_inspection">年检到期</string>
+    <string name="due_insurance">保险到期</string>
+    <string name="due_edit">更新到期日</string>
+    <string name="due_days_left">剩余 %1$d 天</string>
+    <string name="due_expired">已过期</string>
+    <string name="due_unset">未设置</string>
+    <string name="due_pick_inspection">选择年检到期日</string>
+    <string name="due_pick_insurance">选择保险到期日</string>
+    <string name="empty_vehicle">还没有绑定车辆，点击右上角添加</string>
+
+    <!-- 查询 -->
+    <string name="title_query">违章查询</string>
+    <string name="query_tip">选择查询方式并输入信息，系统将模拟从交管平台获取最新违章数据</string>
+    <string name="query_by_plate">车牌号查询</string>
+    <string name="query_by_vin">车架号查询</string>
+    <string name="query_by_engine">发动机号查询</string>
+    <string name="btn_query">查询违章</string>
+    <string name="query_result">查询结果</string>
+    <string name="query_no_result">未查询到车辆信息，请检查输入或先绑定车辆</string>
+
+    <!-- 违章 -->
+    <string name="title_violation_list">违章记录</string>
+    <string name="title_violation_detail">违章详情</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_unhandled">待处理</string>
+    <string name="filter_unpaid">待缴费</string>
+    <string name="label_code">违章代码</string>
+    <string name="label_type">违章类别</string>
+    <string name="label_location">违章路段</string>
+    <string name="label_time">违章时间</string>
+    <string name="label_fine">罚款金额</string>
+    <string name="label_points">扣分</string>
+    <string name="label_deadline">处理截止日期</string>
+    <string name="label_status">处理状态</string>
+    <string name="btn_pay">在线缴费</string>
+    <string name="btn_mark_handled">标记已处理</string>
+    <string name="empty_violation">暂无违章记录</string>
+
+    <!-- 提醒 -->
+    <string name="title_reminder">消息中心</string>
+    <string name="msg_type_violation">违章</string>
+    <string name="msg_type_payment">缴费</string>
+    <string name="msg_type_inspection">年检</string>
+    <string name="msg_type_insurance">保险</string>
+    <string name="msg_type_license">驾驶证</string>
+    <string name="btn_generate">生成预警</string>
+    <string name="btn_read_all">全部已读</string>
+    <string name="btn_send_notice">发送通知</string>
+    <string name="empty_reminder">暂无提醒消息</string>
+    <string name="remind_level">级别</string>
+
+    <!-- 支付 -->
+    <string name="title_payment">在线缴费</string>
+    <string name="payment_tip">本系统为教学演示，支付流程为模拟操作，不会产生真实扣款</string>
+    <string name="payment_method">选择支付方式</string>
+    <string name="pay_wechat">微信支付</string>
+    <string name="pay_alipay">支付宝</string>
+    <string name="pay_confirm">确认支付</string>
+    <string name="title_payment_record">缴费记录</string>
+    <string name="empty_payment">暂无缴费记录</string>
+
+    <!-- 历史 / 统计 / 设置 / 关于 -->
+    <string name="title_history">查询历史</string>
+    <string name="btn_clear_history">清空历史</string>
+    <string name="empty_history">暂无查询历史</string>
+    <string name="title_statistics">违章统计</string>
+    <string name="stat_total">累计违章</string>
+    <string name="stat_points">累计扣分</string>
+    <string name="stat_fine">累计罚款</string>
+    <string name="stat_unpaid">待缴金额</string>
+    <string name="stat_by_vehicle">各车辆违章分布</string>
+    <string name="title_settings">系统设置</string>
+    <string name="setting_remind">开启提醒通知</string>
+    <string name="setting_threshold">扣分预警阈值</string>
+    <string name="setting_threshold_tip">累计扣分达到该值时给出预警</string>
+    <string name="alert_subscribe">违章预警订阅</string>
+    <string name="alert_subscribe_tip">开启后按扣分与罚款阈值自动生成预警，可在消息中心查看</string>
+    <string name="alert_points_title">扣分阈值</string>
+    <string name="alert_fine_title">罚款阈值</string>
+    <string name="title_about">关于软件</string>
+    <string name="about_text">违章查询系统 v1.0\n\n基于 Android 平台开发，提供车辆绑定、违章查询、违章详情、查询历史、违章预警、到期提醒、在线缴费与统计分析等功能。\n\n数据说明：本系统使用本地 SQLite 数据库保存模拟数据，查询结果与支付流程仅用于课程演示，不连接真实交管平台。</string>
+
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="yuan">元</string>
+    <string name="delete_confirm">确定删除该车辆及其全部违章记录吗？</string>
+    <string name="tag_unread">未读</string>
+    <string name="cancel">取消</string>
+    <string name="query_success">查询完成：找到 %1$d 条违章记录</string>
+    <string name="pay_success">支付成功，流水号：%1$s</string>
+</resources>

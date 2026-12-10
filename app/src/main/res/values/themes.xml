@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 全局主题：浅色页面、亮色状态栏、品牌色控件 -->
+    <style name="Theme.ViolationQuery" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorControlNormal">@color/textSecondary</item>
+        <item name="colorControlActivated">@color/colorPrimary</item>
+        <item name="colorControlHighlight">@color/brandLight</item>
+        <item name="android:windowBackground">@color/windowBackground</item>
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+        <item name="android:textColorHint">@color/textPlaceholder</item>
+        <item name="android:statusBarColor">@color/windowBackground</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- 启动页主题：深色展厅底，无标题栏，状态栏同底色 -->
+    <style name="Theme.ViolationQuery.Splash" parent="Theme.ViolationQuery">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">@color/splashBackgroundTop</item>
+        <item name="android:navigationBarColor">@color/splashBackgroundBottom</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- 顶部导航：白底 + 1dp 分隔线，替代原来的整块品牌色 -->
+    <style name="TextAppearance.VQ.ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">@dimen/font_title_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="Widget.VQ.Toolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@drawable/bg_header</item>
+        <item name="android:elevation">0dp</item>
+        <item name="titleTextColor">@color/textPrimary</item>
+        <item name="titleTextAppearance">@style/TextAppearance.VQ.ToolbarTitle</item>
+        <item name="subtitleTextColor">@color/textSecondary</item>
+        <item name="contentInsetStart">@dimen/space_16</item>
+    </style>
+
+    <!-- 卡片容器模块：白底大圆角，统一内边距 -->
+    <style name="Widget.VQ.Card" parent="">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">@dimen/card_padding</item>
+    </style>
+
+    <!-- 文字排版模块 -->
+    <style name="Text.VQ.PageTitle" parent="">
+        <item name="android:textSize">@dimen/font_title_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="Text.VQ.Section" parent="">
+        <item name="android:textSize">@dimen/font_title_medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="Text.VQ.Body" parent="">
+        <item name="android:textSize">@dimen/font_body_medium</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="Text.VQ.Caption" parent="">
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <style name="Text.VQ.Hint" parent="">
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <style name="Text.VQ.Label" parent="">
+        <item name="android:textSize">@dimen/font_body_medium</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <style name="Text.VQ.Value" parent="">
+        <item name="android:textSize">@dimen/font_body_large</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="Text.VQ.StatValue" parent="">
+        <item name="android:textSize">@dimen/font_mark</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/brandColor</item>
+    </style>
+
+    <style name="Text.VQ.Money" parent="">
+        <item name="android:textSize">@dimen/font_mark</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/errorColor</item>
+    </style>
+
+    <!-- 标签模块 -->
+    <style name="Widget.VQ.Tag" parent="">
+        <item name="android:background">@drawable/bg_tag_blue</item>
+        <item name="android:paddingStart">@dimen/space_8</item>
+        <item name="android:paddingEnd">@dimen/space_8</item>
+        <item name="android:paddingTop">@dimen/space_2</item>
+        <item name="android:paddingBottom">@dimen/space_2</item>
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:textColor">@color/brandColor</item>
+    </style>
+
+    <!-- 输入框模块 -->
+    <style name="Widget.VQ.Input" parent="">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:minHeight">@dimen/control_height</item>
+        <item name="android:paddingStart">@dimen/space_12</item>
+        <item name="android:paddingEnd">@dimen/space_12</item>
+        <item name="android:paddingTop">@dimen/space_12</item>
+        <item name="android:paddingBottom">@dimen/space_12</item>
+        <item name="android:textSize">@dimen/font_title_medium</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textColorHint">@color/textPlaceholder</item>
+    </style>
+
+    <!-- 按钮模块 -->
+    <style name="Widget.VQ.Button" parent="Widget.AppCompat.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">@dimen/font_body_large</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">@dimen/control_height</item>
+        <item name="android:paddingStart">@dimen/space_16</item>
+        <item name="android:paddingEnd">@dimen/space_16</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- 主按钮：品牌色实底 + 反白文字 -->
+    <style name="Widget.VQ.Button.Primary">
+        <item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">@color/textAnti</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 次按钮：白底 + 品牌色描边 -->
+    <style name="Widget.VQ.Button.Secondary">
+        <item name="android:background">@drawable/bg_btn_secondary</item>
+        <item name="android:textColor">@color/btn_text_secondary</item>
+    </style>
+
+    <!-- 浅色按钮：品牌浅底，用于首页快捷入口 -->
+    <style name="Widget.VQ.Button.Light">
+        <item name="android:background">@drawable/bg_btn_light</item>
+        <item name="android:textColor">@color/brandColor</item>
+        <item name="android:textSize">@dimen/font_body_medium</item>
+        <item name="android:minHeight">@dimen/control_height_medium</item>
+        <item name="android:paddingStart">@dimen/space_8</item>
+        <item name="android:paddingEnd">@dimen/space_8</item>
+    </style>
+
+    <!-- 文字按钮 -->
+    <style name="Widget.VQ.Button.Text">
+        <item name="android:background">@drawable/bg_btn_text</item>
+        <item name="android:textColor">@color/btn_text_brand</item>
+        <item name="android:textSize">@dimen/font_body_medium</item>
+        <item name="android:minHeight">@dimen/control_height_medium</item>
+    </style>
+
+    <!-- 危险文字按钮 -->
+    <style name="Widget.VQ.Button.Danger">
+        <item name="android:background">@drawable/bg_btn_text</item>
+        <item name="android:textColor">@color/btn_text_danger</item>
+        <item name="android:textSize">@dimen/font_body_medium</item>
+        <item name="android:minHeight">@dimen/control_height_medium</item>
+    </style>
+
+    <!-- 筛选胶囊：浅底品牌字 -->
+    <style name="Widget.VQ.Button.Chip">
+        <item name="android:background">@drawable/bg_btn_light</item>
+        <item name="android:textColor">@color/brandColor</item>
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:minHeight">@dimen/control_height_small</item>
+        <item name="android:paddingStart">@dimen/space_4</item>
+        <item name="android:paddingEnd">@dimen/space_4</item>
+    </style>
+
+    <!-- 底部导航项模块 -->
+    <style name="Widget.VQ.NavItem" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <!-- 底部导航：图标 + 文字纵向组合 -->
+    <style name="Widget.VQ.NavTab" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingTop">@dimen/space_6</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+
+    <style name="Widget.VQ.NavIcon" parent="">
+        <item name="android:layout_width">@dimen/space_24</item>
+        <item name="android:layout_height">@dimen/space_24</item>
+        <item name="android:tint">@color/textSecondary</item>
+    </style>
+
+    <style name="Widget.VQ.NavLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/space_2</item>
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+</resources>
