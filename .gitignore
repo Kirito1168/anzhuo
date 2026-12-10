@@ -1,0 +1,24 @@
+# 环境与安装包（体积过大，不入库）
+tools/
+
+# Gradle
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本地配置与签名
+local.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+*.hprof
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

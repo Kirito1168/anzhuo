@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_vehicle"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="@string/title_add_vehicle"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_payment_record"
+        android:title="@string/title_payment_record"
+        app:showAsAction="never" />
+</menu>

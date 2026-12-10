@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TDesign 色彩 Token 层：业务代码只引用这些语义变量，不直接写色值 -->
+<resources>
+    <!-- 品牌色 brand-7 / brand-8 / brand-6 -->
+    <color name="colorPrimary">#0052D9</color>
+    <color name="colorPrimaryDark">#003CAB</color>
+    <color name="colorAccent">#0052D9</color>
+    <color name="brandColor">#0052D9</color>
+    <color name="brandHover">#366EF4</color>
+    <color name="brandActive">#003CAB</color>
+    <color name="brandLight">#F2F3FF</color>
+    <color name="brandLight2">#D9E1FF</color>
+    <color name="brandDisabled">#B5C7FF</color>
+
+    <!-- 语义色 -->
+    <color name="successColor">#2BA471</color>
+    <color name="warningColor">#E37318</color>
+    <color name="errorColor">#D54941</color>
+    <color name="successLight">#E3F9E9</color>
+    <color name="warningLight">#FFF1E9</color>
+    <color name="errorLight">#FFF0ED</color>
+
+    <!-- 中性色 gray-1 / 容器 / 描边 -->
+    <color name="windowBackground">#F3F3F3</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="componentBackground">#E8E8E8</color>
+    <color name="divider">#E8E8E8</color>
+    <color name="borderColor">#DCDCDC</color>
+
+    <!-- 文字色（含透明度，兼容原有 R.color 名称） -->
+    <color name="textPrimary">#E6000000</color>
+    <color name="textSecondary">#99000000</color>
+    <color name="textPlaceholder">#66000000</color>
+    <color name="textDisabled">#42000000</color>
+    <color name="textAnti">#FFFFFFFF</color>
+    <color name="textAntiSecondary">#B3FFFFFF</color>
+
+    <!-- 标签底色（语义浅色） -->
+    <color name="tagBlue">#F2F3FF</color>
+    <color name="tagRed">#FFF0ED</color>
+    <color name="tagGreen">#E3F9E9</color>
+    <color name="tagOrange">#FFF1E9</color>
+</resources>

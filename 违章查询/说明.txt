@@ -1,0 +1,81 @@
+违章查询系统 —— 源码与运行说明
+（报告与答辩视频按后续要求另行提交，本目录先交付可运行系统）
+
+一、工程位置
+ViolationQuery/                     Android Studio 工程根目录
+  app/src/main/java/com/example/violationquery/
+    activity/  14 个界面（MainActivity 为入口，BaseNavActivity 为底部导航基类）
+    adapter/   5 个 BaseAdapter
+    model/     5 个实体类（Vehicle、Violation、QueryRecord、PaymentRecord、Reminder）
+    db/        DBHelper（建库建表+演示数据）、DBManager（全部数据库操作）
+    util/      TimeUtil、Validator、NotificationUtil、AppPrefs
+  app/src/main/res/                 31 个界面/资源文件（layout、values、drawable、menu、mipmap）
+  app/src/main/AndroidManifest.xml  注册 14 个 Activity，声明 POST_NOTIFICATIONS 权限
+  gradlew / gradlew.bat             Gradle wrapper（已生成）
+  gradle/wrapper/gradle-wrapper.jar  wrapper 依赖
+  local.properties                  指向本机 SDK：C:\Android\Sdk
+  app/build/outputs/apk/debug/app-debug.apk  已编译的可安装 APK（3.0 MB）
+违章查询_源代码.zip                  整个工程源码打包，可直接作为“源代码”附件提交
+模拟器验证截图/                      在 Android 模拟器上实拍的 10 张验证截图
+
+二、已实现的题目功能
+1. 车辆绑定：输入车牌号、车架号（17 位，不含 I/O/Q）、发动机号、品牌型号、颜色、车主；
+   支持多车辆管理（添加、编辑、删除、设为默认车辆）。
+2. 违章查询：可按车牌号 / 车架号 / 发动机号三种方式查询，查询时模拟从交管平台拉取最新数据
+   （每辆车最多演示 6 条新增记录），并把每次查询写入查询历史。
+3. 违章详情：显示违章代码、类别、路段、时间、罚款金额、扣分、处理截止日期、处理状态。
+4. 多车辆管理：车辆列表、车辆详情、默认车辆统计，删除车辆时级联删除其违章与提醒。
+5. 历史记录：记录查询关键字、查询方式、时间与结果条数，可清空。
+6. 违章预警：按设置页的扣分阈值（6/9/11 分）自动生成扣分预警；未缴费违章截止日期在
+   14 天内自动生成到期提醒，重复点击不会生成重复记录。
+7. 到期提醒：消息列表按未读、级别、日期排序，点击查看详情并标记已读，可一键全部已读、
+   一键生成预警，可向系统通知栏发送通知（兼容 Android 8.0 通知渠道和 13 运行时权限）。
+8. 在线支付：选择微信/支付宝，确认后模拟扣款，事务内更新违章状态、写入缴费流水、
+   生成缴费成功提醒，可用“缴费记录”查看全部流水。
+9. 统计分析：总体违章数、累计扣分、累计罚款、待缴金额，以及各车辆违章数量条形对比。
+10. 系统设置：SharedPreferences 保存提醒开关与扣分预警阈值。
+
+三、运行与演示步骤
+1. 方式一（推荐）：用 Android Studio 打开 ViolationQuery 目录，等待 Gradle 同步完成后点 Run。
+   方式二（命令行）：设置 JAVA_HOME 为 tools/jdk17，在工程目录执行
+       ./gradlew assembleDebug
+   产物为 app/build/outputs/apk/debug/app-debug.apk，可用 adb install -r 安装。
+2. 首次启动由 DBHelper 自动建立 violation.db，并写入 3 辆车、12 条违章、3 条查询历史、
+   2 条缴费记录和 4 条提醒作为演示数据。多次查询会最多再增加 6 条模拟违章。
+3. 演示路线建议：
+   首页 → 违章查询（输入 苏A12345 / LSVAU033X92134567 / 1234567 三种方式）→ 查看违章详情
+   → 在线缴费（微信或支付宝）→ 返回车辆列表查看统计 → 消息提醒（生成预警、发送通知）
+   → 查询历史 → 违章统计 → 系统设置（修改扣分阈值）→ 关于软件。
+4. 缴费、查询均为本地模拟，不连接真实交管平台，不产生真实扣款。
+
+四、代码量统计（含界面 XML，总计 4766 行；其中 Java 2856 行、XML 1910 行）
+模块 A  数据库/实体/工具类      11 个文件   1149 行
+模块 B  首页与车辆管理          13 个文件   1302 行
+模块 C  查询与违章业务流程      12 个文件    986 行
+模块 D  提醒、支付与统计设置    16 个文件   1091 行
+模块 E  全局资源与工程配置      10 个文件    198 行
+小组总代码量远超 1000 行；A~D 四个模块每个均超过 200 行，可按组员分工认领，
+组长承担的需求分析、系统设计、测试与报告等工作可按题目要求折算 100 行。
+
+五、校验说明
+1. 静态检查：14 个 Activity 全部在清单中注册；R.id/R.string/R.layout/R.drawable 引用与资源
+   定义一致；31 个 XML 均可正常解析；Java 解析阶段无语法错误。
+2. 实际编译：使用 JDK 17 + Gradle 8.2 + Android SDK Platform 34 / Build Tools 34.0.0
+   成功执行 ./gradlew assembleDebug，生成 app-debug.apk（31 个任务全部成功）。
+3. 实机（模拟器）验证：在 Android 14（API 34）x86_64 AVD 上安装并启动，依次验证了：
+   首页统计、VIN 查询（含“本次新增 1 条”）、查询结果进详情、在线支付（微信，生成流水号
+   WX… 并弹出系统通知）、消息提醒、违章统计、车辆管理；清空日志后复测无 FATAL 崩溃。
+   截图见“模拟器验证截图/”。
+4. 已修复真实运行暴露的问题：清单中 Activity 包名漏写 .activity 导致 ClassNotFoundException、
+   QueryActivity 查询结果条目缺少点击监听、各页面标题栏显示为应用名、底部导航高亮残留。
+
+六、本机环境（tools/ 目录）
+android-studio-rabbit3-windows.exe  Android Studio Rabbit 3（2026.2.3，SHA-256 校验通过）
+jdk17.zip / jdk17/                  Temurin JDK 17（运行 Gradle 8.2 所需）
+gradle-8.2-bin.zip                  Gradle 8.2
+platform-34-ext12_r01.zip 等        SDK Platform 34、Build Tools 34、platform-tools、
+                                   cmdline-tools、Emulator、Android 34 x86_64 系统镜像
+Android Studio 已安装：C:\Program Files\Android\Android Studio\bin\studio64.exe
+SDK 安装位置：C:\Android\Sdk（AVD 名称 VQ，位于 C:\Users\habin\.android\avd）
+说明：Android Studio 安装向导首次启动会提示“Unable to access Android SDK add-on list”，
+这是因为无法访问 Google 的组件列表接口；点 Cancel 跳过即可，SDK 已离线配置完整。

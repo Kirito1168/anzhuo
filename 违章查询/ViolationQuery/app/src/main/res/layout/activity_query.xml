@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <TextView
+                style="@style/Text.VQ.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:lineSpacingExtra="4dp"
+                android:padding="@dimen/card_padding"
+                android:text="@string/query_tip" />
+
+            <RadioGroup
+                android:id="@+id/rg_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="@dimen/space_8">
+
+                <RadioButton
+                    android:id="@+id/rb_plate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="@string/query_by_plate"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rb_vin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/query_by_vin"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rb_engine"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/query_by_engine"
+                    android:textSize="12sp" />
+            </RadioGroup>
+
+            <EditText
+                android:id="@+id/et_key"
+                style="@style/Widget.VQ.Input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginTop="@dimen/space_12"
+                android:hint="@string/hint_plate"
+                android:inputType="textCapCharacters"
+                android:maxLines="1" />
+
+            <Button
+                android:id="@+id/btn_query"
+                style="@style/Widget.VQ.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginTop="@dimen/space_16"
+                android:text="@string/btn_query" />
+
+            <TextView
+                android:id="@+id/tv_summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_16"
+                android:textColor="@color/brandColor"
+                android:textSize="@dimen/font_body_medium"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/Text.VQ.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_16"
+                android:text="@string/query_result" />
+
+            <ListView
+                android:id="@+id/lv_result"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:layout_marginTop="@dimen/space_8"
+                android:background="@drawable/bg_card"
+                android:divider="@color/divider"
+                android:dividerHeight="1dp"
+                android:padding="@dimen/space_4" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

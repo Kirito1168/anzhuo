@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_plate" />
+
+                <EditText
+                    android:id="@+id/et_plate"
+                    style="@style/Widget.VQ.Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:hint="@string/hint_plate"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1" />
+
+                <TextView
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/label_vin" />
+
+                <EditText
+                    android:id="@+id/et_vin"
+                    style="@style/Widget.VQ.Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:hint="@string/hint_vin"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1" />
+
+                <TextView
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/label_engine" />
+
+                <EditText
+                    android:id="@+id/et_engine"
+                    style="@style/Widget.VQ.Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:hint="@string/hint_engine"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1" />
+
+                <TextView
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/label_brand" />
+
+                <EditText
+                    android:id="@+id/et_brand"
+                    style="@style/Widget.VQ.Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:hint="@string/hint_brand"
+                    android:maxLines="1" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Text.VQ.Body"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_color" />
+
+                        <EditText
+                            android:id="@+id/et_color"
+                            style="@style/Widget.VQ.Input"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/control_height"
+                            android:layout_marginTop="@dimen/space_8"
+                            android:hint="@string/hint_color"
+                            android:maxLines="1" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_12"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Text.VQ.Body"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_owner" />
+
+                        <EditText
+                            android:id="@+id/et_owner"
+                            style="@style/Widget.VQ.Input"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/control_height"
+                            android:layout_marginTop="@dimen/space_8"
+                            android:hint="@string/hint_owner"
+                            android:maxLines="1" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Text.VQ.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/label_note" />
+
+                <EditText
+                    android:id="@+id/et_note"
+                    style="@style/Widget.VQ.Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:gravity="top"
+                    android:hint="@string/hint_note"
+                    android:maxLines="2"
+                    android:minHeight="72dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_20"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_cancel"
+                    style="@style/Widget.VQ.Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginEnd="@dimen/space_6"
+                    android:layout_weight="1"
+                    android:text="@string/btn_cancel" />
+
+                <Button
+                    android:id="@+id/btn_save"
+                    style="@style/Widget.VQ.Button.Primary"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/control_height"
+                    android:layout_marginStart="@dimen/space_6"
+                    android:layout_weight="1"
+                    android:text="@string/btn_save" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

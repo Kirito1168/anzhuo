@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 共用顶部导航模块：白底、1dp 分隔线、统一标题排版 -->
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/toolbar"
+    style="@style/Widget.VQ.Toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize" />

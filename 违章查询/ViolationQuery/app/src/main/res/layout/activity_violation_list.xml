@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/page_padding"
+        android:layout_marginTop="@dimen/space_12"
+        android:layout_marginEnd="@dimen/page_padding"
+        android:background="@drawable/bg_card"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_8"
+        android:weightSum="4">
+
+        <Button
+            android:id="@+id/btn_all"
+            style="@style/Widget.VQ.Button.Chip"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_small"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:text="@string/filter_all" />
+
+        <Button
+            android:id="@+id/btn_unhandled"
+            style="@style/Widget.VQ.Button.Chip"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_small"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:text="@string/filter_unhandled" />
+
+        <Button
+            android:id="@+id/btn_unpaid"
+            style="@style/Widget.VQ.Button.Chip"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_small"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:text="@string/filter_unpaid" />
+
+        <Button
+            android:id="@+id/btn_refresh"
+            style="@style/Widget.VQ.Button.Primary"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/control_height_small"
+            android:layout_marginStart="3dp"
+            android:layout_weight="1"
+            android:paddingStart="@dimen/space_4"
+            android:paddingEnd="@dimen/space_4"
+            android:text="@string/btn_query"
+            android:textSize="@dimen/font_body_small" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_summary"
+        style="@style/Text.VQ.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/space_16"
+        android:paddingTop="@dimen/space_8"
+        android:paddingEnd="@dimen/space_16"
+        android:paddingBottom="@dimen/space_4" />
+
+    <ListView
+        android:id="@+id/lv_violation"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="0dp"
+        android:paddingStart="@dimen/page_padding"
+        android:paddingTop="@dimen/space_4"
+        android:paddingEnd="@dimen/page_padding"
+        android:paddingBottom="@dimen/space_4"
+        android:scrollbars="none" />
+</LinearLayout>

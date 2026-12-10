@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/windowBackground"
+    android:orientation="vertical">
+
+    <include layout="@layout/include_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page_padding">
+
+            <TextView
+                style="@style/Text.VQ.PageTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/home_greeting" />
+
+            <!-- 当前车辆：品牌色主视觉卡片，反白文字 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_hero_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_20">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_default_car"
+                    android:textColor="@color/textAntiSecondary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tv_plate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_6"
+                    android:text="@string/home_no_vehicle"
+                    android:textColor="@color/textAnti"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_car_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_6"
+                    android:textColor="@color/textAntiSecondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- 数据概览 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="@dimen/card_padding"
+                android:weightSum="3">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_total"
+                        style="@style/Text.VQ.StatValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
+
+                    <TextView
+                        style="@style/Text.VQ.Hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:text="@string/home_stat_violation" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_points"
+                        style="@style/Text.VQ.Money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
+
+                    <TextView
+                        style="@style/Text.VQ.Hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:text="@string/home_stat_points" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_fine"
+                        style="@style/Text.VQ.Money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
+
+                    <TextView
+                        style="@style/Text.VQ.Hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:text="@string/home_stat_fine" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 快捷入口 -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:columnCount="2"
+                android:padding="@dimen/space_8">
+
+                <Button
+                    android:id="@+id/btn_query"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_query" />
+
+                <Button
+                    android:id="@+id/btn_vehicle"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_vehicle" />
+
+                <Button
+                    android:id="@+id/btn_history"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_history" />
+
+                <Button
+                    android:id="@+id/btn_remind"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_remind" />
+
+                <Button
+                    android:id="@+id/btn_pay"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_pay" />
+
+                <Button
+                    android:id="@+id/btn_stat"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_stat" />
+
+                <Button
+                    android:id="@+id/btn_settings"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_settings" />
+
+                <Button
+                    android:id="@+id/btn_about"
+                    style="@style/Widget.VQ.Button.Light"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="@dimen/space_4"
+                    android:text="@string/home_quick_about" />
+            </GridLayout>
+
+            <!-- 最近违章 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    style="@style/Text.VQ.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_recent" />
+
+                <TextView
+                    android:id="@+id/tv_recent"
+                    style="@style/Text.VQ.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:lineSpacingExtra="4dp" />
+
+                <Button
+                    android:id="@+id/btn_all_violation"
+                    style="@style/Widget.VQ.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/control_height_medium"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:text="@string/home_view_all" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/bottom_nav" />
+</LinearLayout>
