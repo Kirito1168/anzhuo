@@ -31,6 +31,7 @@ public class AddVehicleActivity extends BaseNavActivity {
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         setTitle(R.string.title_add_vehicle);
+        toolbar.setNavigationIcon(android.R.drawable.ic_menu_revert);
         toolbar.setNavigationOnClickListener(v -> finish());
 
         db = DBManager.get(this);

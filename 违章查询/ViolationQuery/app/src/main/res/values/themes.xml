@@ -136,7 +136,7 @@
     <!-- 次按钮：白底 + 品牌色描边 -->
     <style name="Widget.VQ.Button.Secondary">
         <item name="android:background">@drawable/bg_btn_secondary</item>
-        <item name="android:textColor">@color/brandColor</item>
+        <item name="android:textColor">@color/btn_text_secondary</item>
     </style>
 
     <!-- 浅色按钮：品牌浅底，用于首页快捷入口 -->
