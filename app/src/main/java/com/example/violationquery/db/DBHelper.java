@@ -6,6 +6,9 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
+import com.example.violationquery.util.PasswordUtil;
+import com.example.violationquery.util.TimeUtil;
+
 /**
  * 数据库辅助类：创建 violation.db 及各业务表，并写入可演示的模拟数据。
  * <p>
@@ -211,6 +214,9 @@ public class DBHelper extends SQLiteOpenHelper {
         if (count(db, T_UPKEEP) == 0) {
             seedUpkeep(db);
         }
+        if (count(db, T_USER) == 0) {
+            seedUser(db);
+        }
     }
 
     private int count(SQLiteDatabase db, String table) {
@@ -325,5 +331,13 @@ public class DBHelper extends SQLiteOpenHelper {
         for (Object[] r : rows) {
             db.execSQL(sql, r);
         }
+    }
+
+    /** 预置演示账号：admin / 123456，密码同样以「盐:摘要」形式存储 */
+    private void seedUser(SQLiteDatabase db) {
+        db.execSQL("INSERT INTO " + T_USER
+                        + " (username,password,nickname,phone,created_at) VALUES (?,?,?,?,?)",
+                new Object[]{"admin", PasswordUtil.hash("123456"), "演示用户",
+                        "13800000000", TimeUtil.now()});
     }
 }
