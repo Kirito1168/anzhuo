@@ -166,6 +166,8 @@
     <string name="btn_query">查询违章</string>
     <string name="query_result">查询结果</string>
     <string name="query_no_result">未查询到车辆信息，请检查输入或先绑定车辆</string>
+    <string name="query_empty_hint">输入车牌号、车架号或发动机号后点击查询</string>
+    <string name="query_no_violation">该车辆当前没有违章记录</string>
 
     <!-- 违章 -->
     <string name="title_violation_list">违章记录</string>
@@ -220,6 +222,7 @@
     <string name="stat_by_vehicle">各车辆违章分布</string>
     <string name="title_settings">系统设置</string>
     <string name="setting_remind">开启提醒通知</string>
+    <string name="setting_remind_tip">关闭后不再推送违章、年检、保险到期等提醒</string>
     <string name="setting_threshold">扣分预警阈值</string>
     <string name="setting_threshold_tip">累计扣分达到该值时给出预警</string>
     <string name="alert_subscribe">违章预警订阅</string>

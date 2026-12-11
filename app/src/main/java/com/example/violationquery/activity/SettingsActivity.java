@@ -10,7 +10,7 @@ import androidx.appcompat.widget.Toolbar;
 import com.example.violationquery.R;
 import com.example.violationquery.util.AppPrefs;
 
-/** 系统设置：提醒开关与扣分预警阈值，使用 SharedPreferences 持久化 */
+/** 系统设置：提醒通知总开关、违章预警订阅（扣分 / 罚款阈值），使用 SharedPreferences 持久化 */
 public class SettingsActivity extends BaseNavActivity {
 
     @Override
@@ -29,22 +29,6 @@ public class SettingsActivity extends BaseNavActivity {
                     Toast.LENGTH_SHORT).show();
         });
 
-        RadioGroup rg = findViewById(R.id.rg_threshold);
-        int threshold = AppPrefs.pointThreshold(this);
-        if (threshold == 6) {
-            rg.check(R.id.rb_6);
-        } else if (threshold == 11) {
-            rg.check(R.id.rb_11);
-        } else {
-            rg.check(R.id.rb_9);
-        }
-        rg.setOnCheckedChangeListener((group, checkedId) -> {
-            int value = checkedId == R.id.rb_6 ? 6 : (checkedId == R.id.rb_11 ? 11 : 9);
-            AppPrefs.setPointThreshold(this, value);
-            Toast.makeText(this, "扣分预警阈值已设为 " + value + " 分",
-                    Toast.LENGTH_SHORT).show();
-        });
-
         setupAlertSubscribe();
     }
 
@@ -58,6 +42,7 @@ public class SettingsActivity extends BaseNavActivity {
                     Toast.LENGTH_SHORT).show();
         });
 
+        // 扣分阈值只保留一组控件，同时写入两套偏好键，避免历史数据不一致
         RadioGroup rgPoints = findViewById(R.id.rg_alert_points);
         int points = AppPrefs.alertPoints(this);
         rgPoints.check(points == 6 ? R.id.rb_alert_6
@@ -66,6 +51,9 @@ public class SettingsActivity extends BaseNavActivity {
             int value = checkedId == R.id.rb_alert_6 ? 6
                     : checkedId == R.id.rb_alert_11 ? 11 : 9;
             AppPrefs.setAlertPoints(this, value);
+            AppPrefs.setPointThreshold(this, value);
+            Toast.makeText(this, "扣分预警阈值已设为 " + value + " 分",
+                    Toast.LENGTH_SHORT).show();
         });
 
         RadioGroup rgFine = findViewById(R.id.rg_alert_fine);

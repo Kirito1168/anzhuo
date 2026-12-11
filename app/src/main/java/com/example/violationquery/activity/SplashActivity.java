@@ -97,6 +97,8 @@ public class SplashActivity extends AppCompatActivity
     private float halfDiagXZ = 1f;
     private long startNanos;
     private boolean rendering;
+    /** 连续出帧失败次数，用于 EGL 异常时自动降级 */
+    private int emptyFrames;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -357,6 +359,13 @@ public class SplashActivity extends AppCompatActivity
             if (began) {
                 renderer.render(filaView);
                 renderer.endFrame();
+                emptyFrames = 0;
+            } else if (++emptyFrames > 45) {
+                // EGL 上下文创建失败时 beginFrame 会一直返回 false，此时画面纯黑，
+                // 主动隐藏 3D 层露出渐变背景，避免启动页黑屏
+                degrade3D();
+                destroy3D();
+                return;
             }
         } catch (Throwable ignored) {
             degrade3D();

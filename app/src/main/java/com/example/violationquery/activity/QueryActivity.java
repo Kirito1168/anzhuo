@@ -30,6 +30,8 @@ public class QueryActivity extends BaseNavActivity {
     private EditText etKey;
     private TextView tvSummary;
     private ListView listView;
+    private View emptyView;
+    private TextView tvEmptyTip;
     private List<Violation> result;
 
     @Override
@@ -47,6 +49,8 @@ public class QueryActivity extends BaseNavActivity {
         etKey = findViewById(R.id.et_key);
         tvSummary = findViewById(R.id.tv_summary);
         listView = findViewById(R.id.lv_result);
+        emptyView = findViewById(R.id.ll_result_empty);
+        tvEmptyTip = findViewById(R.id.tv_result_empty);
         result = new ArrayList<>();
         listView.setAdapter(new ViolationAdapter(this, result));
         listView.setOnItemClickListener((parent, view, position, id) -> {
@@ -54,6 +58,7 @@ public class QueryActivity extends BaseNavActivity {
             intent.putExtra("violation", result.get(position));
             startActivity(intent);
         });
+        showEmpty(R.string.query_empty_hint);
 
         rgType.setOnCheckedChangeListener((group, checkedId) -> {
             if (checkedId == R.id.rb_vin) {
@@ -91,6 +96,7 @@ public class QueryActivity extends BaseNavActivity {
         if (car == null) {
             result.clear();
             ((ViolationAdapter) listView.getAdapter()).notifyDataSetChanged();
+            showEmpty(R.string.query_no_result);
             tvSummary.setVisibility(View.VISIBLE);
             tvSummary.setText(R.string.query_no_result);
             db.addQueryRecord(key.toUpperCase(), type, 0);
@@ -101,6 +107,11 @@ public class QueryActivity extends BaseNavActivity {
         result.clear();
         result.addAll(db.queryViolations(car.getId(), "all"));
         ((ViolationAdapter) listView.getAdapter()).notifyDataSetChanged();
+        if (result.isEmpty()) {
+            showEmpty(R.string.query_no_violation);
+        } else {
+            hideEmpty();
+        }
 
         double fine = 0;
         int points = 0;
@@ -118,5 +129,15 @@ public class QueryActivity extends BaseNavActivity {
         db.addQueryRecord(key.toUpperCase(), type, result.size());
         Toast.makeText(this, "查询完成，共 " + result.size() + " 条记录",
                 Toast.LENGTH_SHORT).show();
+    }
+
+    /** 结果为空时展示空状态占位，避免出现空白卡片 */
+    private void showEmpty(int tipRes) {
+        tvEmptyTip.setText(tipRes);
+        emptyView.setVisibility(View.VISIBLE);
+    }
+
+    private void hideEmpty() {
+        emptyView.setVisibility(View.GONE);
     }
 }
